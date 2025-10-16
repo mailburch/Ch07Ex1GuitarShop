@@ -1,0 +1,25 @@
+﻿@model IDictionary<string, string>
+@{
+    ViewData["Title"] = "Contact Us";
+}
+
+<h1>@ViewData["Title"]</h1>
+<p>Here’s how you can reach us:</p>
+
+<table class="table table-bordered w-50">
+    <thead>
+        <tr>
+            <th>Method</th>
+            <th>Details</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Key</td>
+                <td>@item.Value</td>
+            </tr>
+        }
+    </tbody>
+</table>
